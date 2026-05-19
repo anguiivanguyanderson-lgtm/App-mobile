@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+
+    <!-- iOS PWA -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FileShare" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <!-- SEO / Social -->
+    <meta name="description" content="Real WebRTC peer-to-peer file sharing. No servers. No limits. No accounts." />
+    <meta property="og:title" content="FileShare - P2P File Transfer" />
+    <meta property="og:description" content="Share files instantly between devices via WebRTC. End-to-end, no upload limits." />
+    <meta property="og:type" content="website" />
+
+    <!-- Inline icon (SVG data URI) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Cpath d='M30 50 L50 30 L70 50 M50 30 L50 75' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236366f1'/%3E%3Cpath d='M30 50 L50 30 L70 50 M50 30 L50 75' stroke='white' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+    <!-- Inline manifest -->
+    <link rel="manifest" href='data:application/json,{"name":"FileShare","short_name":"FileShare","start_url":"./","display":"standalone","background_color":"%2309090b","theme_color":"%236366f1","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"%3E%3Crect width=\"100\" height=\"100\" rx=\"22\" fill=\"%236366f1\"/%3E%3Cpath d=\"M30 50 L50 30 L70 50 M50 30 L50 75\" stroke=\"white\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/%3E%3C/svg%3E","sizes":"any","type":"image/svg+xml"}]}' />
+
+    <title>FileShare - Real P2P File Transfer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

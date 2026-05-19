@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@custom-variant light (&:where(.light, .light *));
+
+@theme {
+  --color-primary: #6366f1;
+  --color-primary-foreground: #ffffff;
+}
+
+html, body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #09090b;
+  color: #fff;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+html.light, html.light body {
+  background: #fafafa;
+  color: #18181b;
+}
+
+/* Theme overrides for light mode */
+.light .bg-zinc-950 { background-color: #fafafa !important; }
+.light .bg-zinc-900 { background-color: #ffffff !important; }
+.light .bg-zinc-900\/80,
+.light .bg-zinc-950\/80,
+.light .bg-zinc-950\/90 { background-color: rgba(255, 255, 255, 0.92) !important; }
+.light .bg-zinc-900\/50,
+.light .bg-zinc-800\/70 { background-color: rgba(244, 244, 245, 0.7) !important; }
+.light .border-zinc-800 { border-color: #e4e4e7 !important; }
+.light .border-zinc-700 { border-color: #d4d4d8 !important; }
+.light .text-white { color: #18181b !important; }
+.light .text-zinc-400 { color: #71717a !important; }
+.light .text-zinc-500 { color: #52525b !important; }
+.light .text-zinc-200 { color: #27272a !important; }
+.light .hover\:bg-zinc-800:hover { background-color: #f4f4f5 !important; }
+.light .bg-zinc-800 { background-color: #f4f4f5 !important; }
+.light .hover\:bg-zinc-800\/70:hover { background-color: rgba(244, 244, 245, 0.7) !important; }
+.light .bg-black { background-color: #18181b !important; }
+.light .bg-black\/90 { background-color: rgba(0, 0, 0, 0.8) !important; }
+.light .text-zinc-700 { color: #a1a1aa !important; }
+.light .from-white { --tw-gradient-from: #18181b !important; }
+.light .to-zinc-400 { --tw-gradient-to: #71717a !important; }
+.light .bg-white { background-color: #18181b !important; }
+.light .text-zinc-950 { color: #fafafa !important; }
+.light .hover\:bg-amber-300:hover { background-color: #fbbf24 !important; color: #18181b !important; }
+
+.file-drop-zone {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #4b5563;
+  border-radius: 20px;
+}
+
+.light ::-webkit-scrollbar-thumb {
+  background-color: #d4d4d8;
+}
+
+/* Safe area for iOS */
+@supports (padding: max(0px)) {
+  .safe-bottom {
+    padding-bottom: max(env(safe-area-inset-bottom), 0px);
+  }
+  .safe-top {
+    padding-top: max(env(safe-area-inset-top), 0px);
+  }
+}
